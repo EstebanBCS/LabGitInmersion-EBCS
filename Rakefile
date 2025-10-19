@@ -2,6 +2,6 @@
 
 task :default => :run
 
-tas :run do 
+task :run do 
  require './lib/hello'
 end
